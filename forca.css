@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+  /* fundo roxo animado com partículas */
+  background: linear-gradient(-45deg, #6a0dad, #9b59b6, #8e44ad, #b565ed);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.container {
+  text-align: center;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(8px);
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 30px #00f;
+}
+
+h1 {
+  color: #fff;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 8px #000;
+}
+
+.word {
+  font-size: 36px;
+  letter-spacing: 12px;
+  margin: 20px 0;
+}
+
+.letters {
+  display: grid;
+  grid-template-columns: repeat(10, 50px);
+  gap: 8px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.letters button {
+  width: 50px;
+  height: 50px;
+  background: #444;
+  color: #fff;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.letters button:hover:enabled {
+  background: #00f;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* letra errada desabilitada */
+.letters button.wrong {
+  background: #666;
+  color: #aaa;
+  cursor: not-allowed;
+}
+
+/* letra correta */
+.letters button.correct {
+  background: #2ecc71;
+  color: #fff;
+  cursor: not-allowed;
+}
+
+.message {
+  font-size: 22px;
+  margin: 15px 0;
+}
+
+#restart {
+  padding: 12px 25px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(90deg, #12cbc4, #00d2d3);
+  color: white;
+  margin-top: 10px;
+  transition: 0.2s;
+}
+
+#restart:hover {
+  transform: scale(1.05);
+}
+
+canvas {
+  margin-top: 20px;
+  border: 2px solid #fff;
+  background: rgba(0,0,0,0.3);
+  border-radius: 8px;
+}

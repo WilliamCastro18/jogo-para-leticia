@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #444;
+}
+
+h1 {
+  color: #fff;
+}
+
+.gameArea {
+  width: 300px;
+  height: 500px;
+  background: url('imagens/estrada.png') repeat-y;
+  background-size: cover;
+  margin: 20px auto;
+  position: relative;
+  overflow: hidden;
+  border: 3px solid #fff;
+}
+
+
+.player {
+  width: 50px;
+  height: 100px;
+  background: url('imagens/player.png') no-repeat center;
+  background-size: cover;
+  position: absolute;
+  bottom: 10px;
+  left: 125px;
+  border-radius: 5px;
+}
+
+.enemy {
+  width: 50px;
+  height: 100px;
+  background: url('imagens/bot1.png') no-repeat center;
+  background-size: cover;
+  position: absolute;
+  top: -120px;
+  border-radius: 5px;
+}

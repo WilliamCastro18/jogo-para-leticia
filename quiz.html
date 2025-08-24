@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz Olímpico - Jogos da Letícia</title>
+  <link rel="stylesheet" href="quiz.css" />
+</head>
+<body>
+  <div class="background-animation"></div>
+
+  <div class="quiz-container">
+    <h1>📋 Desafio de Verdadeiro ou Falso</h1>
+    <p>Responda as 10 perguntas. Você precisa conhecer muito bem o homem mais perfeito do mundo para avançar</p>
+
+    <form id="quizForm">
+      <!-- PERGUNTAS -->
+      <div class="question">
+        <p>1. Strogonoff é minha comida preferida</p>
+        <label><input type="radio" name="q1" value="true" /> Verdadeiro</label>
+        <label><input type="radio" name="q1" value="false" /> Falso</label>
+      </div>
+
+      <div class="question">
+        <p>2. Sanji é melhor que o Zoro</p>
+        <label><input type="radio" name="q2" value="true" /> Verdadeiro</label>
+        <label><input type="radio" name="q2" value="false" /> Falso</label>
+      </div>
+
+      <div class="question">
+        <p>3. Batman é meu herói preferido</p>
+        <label><input type="radio" name="q3" value="true" /> Verdadeiro</label>
+        <label><input type="radio" name="q3" value="false" /> Falso</label>
+      </div>
+
+      <div class="question">
+        <p>4. Senhor dos Anéis: Retorno do Rei é meu filme preferido</p>
+        <label><input type="radio" name="q4" value="true" /> Verdadeiro</label>
+        <label><input type="radio" name="q4" value="false" /> Falso</label>
+      </div>
+
+      <div class="question">
+        <p>5. Açaí é minha sobremesa preferida</p>
+        <label><input type="radio" name="q5" value="true" /> Verdadeiro</label>
+        <label><input type="radio" name="q5" value="false" /> Falso</label>
+      </div>
+
+      <div class="question">
+        <p>6. Meu hobbie preferido é assistir futebol</p>
+        <label><input type="radio" name="q6" value="true" /> Verdadeiro</label>
+        <label><input type="radio" name="q6" value="false" /> Falso</label>
+      </div>
+
+      <div class="question">
+        <p>7. Já alisei o cabelo</p>
+        <label><input type="radio" name="q7" value="true" /> Verdadeiro</label>
+        <label><input type="radio" name="q7" value="false" /> Falso</label>
+      </div>
+
+      <div class="question">
+        <p>8. Já viajei para fora do Brasil</p>
+        <label><input type="radio" name="q8" value="true" /> Verdadeiro</label>
+        <label><input type="radio" name="q8" value="false" /> Falso</label>
+      </div>
+
+      <div class="question">
+        <p>9. Já fiz Muay Thai</p>
+        <label><input type="radio" name="q9" value="true" /> Verdadeiro</label>
+        <label><input type="radio" name="q9" value="false" /> Falso</label>
+      </div>
+
+      <div class="question">
+        <p>10. Tenho aracnofobia</p>
+        <label><input type="radio" name="q10" value="true" /> Verdadeiro</label>
+        <label><input type="radio" name="q10" value="false" /> Falso</label>
+      </div>
+
+      <button type="button" id="checkBtn" onclick="checkAnswers()">Verificar Respostas</button>
+
+      <div class="result" id="result"></div>
+      <div id="nextGame" style="margin-top:20px;"></div>
+    </form>
+  </div>
+
+  <script>
+    const gabarito = {
+      q1: "false",
+      q2: "true",
+      q3: "false",
+      q4: "false",
+      q5: "true",
+      q6: "false",
+      q7: "true",
+      q8: "false",
+      q9: "true",
+      q10: "false"
+    };
+
+    function checkAnswers() {
+      const form = document.forms["quizForm"];
+      let acertos = 0;
+
+      for (let i = 1; i <= 10; i++) {
+        const resposta = form["q" + i].value;
+        if (resposta === gabarito["q" + i]) {
+          acertos++;
+        }
+      }
+
+      const resultDiv = document.getElementById("result");
+      const nextDiv = document.getElementById("nextGame");
+
+      if (acertos >= 6) {
+        resultDiv.innerHTML = `🎉 Você acertou ${acertos}/10!, reinvindique seus chocolates e prossiga!`;
+        nextDiv.innerHTML = `<button type="button" onclick="window.location.href='jogo.html'">🚗 Ir para o próximo jogo</button>`;
+      } else {
+        resultDiv.innerHTML = `❌ Você acertou ${acertos}/10. Tente novamente!`;
+        nextDiv.innerHTML = "";
+      }
+
+    }
+  </script>
+</body>
+</html>

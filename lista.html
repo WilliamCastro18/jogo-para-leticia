@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Desafio da Lista</title>
+  <link rel="stylesheet" href="lista.css"/>
+</head>
+<body>
+  <h1>🧩 Desafio da Lista</h1>
+  <p>Arraste os personagens para os espaços de 1 a 10 (do menor para o maior).  
+     Para receber o prêmio final, acerte todos!</p>
+
+  <div class="game-container">
+    <!-- Área com os personagens -->
+    <div class="characters" id="characters">
+      <img src="imagens/p1.png" class="character" draggable="true" data-order="2">
+      <img src="imagens/p2.png" class="character" draggable="true" data-order="10">
+      <img src="imagens/p3.png" class="character" draggable="true" data-order="9">
+      <img src="imagens/p4.png" class="character" draggable="true" data-order="8">
+      <img src="imagens/p5.png" class="character" draggable="true" data-order="4">
+      <img src="imagens/p6.png" class="character" draggable="true" data-order="5">
+      <img src="imagens/p7.png" class="character" draggable="true" data-order="6">
+      <img src="imagens/p8.png" class="character" draggable="true" data-order="7">
+      <img src="imagens/p9.png" class="character" draggable="true" data-order="1">
+      <img src="imagens/p10.png" class="character" draggable="true" data-order="3">
+    </div>
+
+    <!-- Área da lista -->
+    <div class="list">
+      <div class="dropzone" data-position="1">1</div>
+      <div class="dropzone" data-position="2">2</div>
+      <div class="dropzone" data-position="3">3</div>
+      <div class="dropzone" data-position="4">4</div>
+      <div class="dropzone" data-position="5">5</div>
+      <div class="dropzone" data-position="6">6</div>
+      <div class="dropzone" data-position="7">7</div>
+      <div class="dropzone" data-position="8">8</div>
+      <div class="dropzone" data-position="9">9</div>
+      <div class="dropzone" data-position="10">10</div>
+    </div>
+  </div>
+
+  <button onclick="checkList()">Verificar</button>
+  <p id="result"></p>
+
+  <script src="lista.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  color: #fff;
+  
+  /* fundo bonito com gradiente */
+  background: linear-gradient(135deg, #1a1a1a, #333, #111);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+}
+
+/* animação do gradiente */
+@keyframes gradientBG {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+h1 {
+  color: #ffd700;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+p {
+  max-width: 500px;
+  font-size: 18px;
+  line-height: 1.5em;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #ffd700;
+  border-radius: 8px;
+  margin-top: 15px;
+  text-align: center;
+  background: #222;
+  color: #fff;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #ffea00;
+  box-shadow: 0 0 8px #ffea00;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: linear-gradient(90deg, #ff9800, #ff5722);
+  color: white;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 152, 0, 0.7);
+}
+
+.hidden {
+  display: none;
+}
+
+.success {
+  color: #0f0;
+  margin-top: 20px;
+  font-size: 18px;
+  text-shadow: 0 0 10px #0f0;
+}
+
+.error {
+  color: #f33;
+  margin-top: 20px;
+  font-size: 18px;
+  text-shadow: 0 0 10px #f33;
+}
